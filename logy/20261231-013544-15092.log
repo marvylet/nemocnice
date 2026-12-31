@@ -1,0 +1,17 @@
+2026-12-31 01:35:44 START BEZ_OMEZENI 10 procesů=16 úkolů=4
+obdobi 2 po
+lekar Adam
+lekar Barbora
+obsazeni D 1
+obsazeni N 1
+
+
+2026-12-31 01:35:45 worker-0 pid=14812 začíná úkol [1, 2, 2]
+2026-12-31 01:35:45 worker-0 dokončil úkol, nalezeno celkem 1
+2026-12-31 01:35:45 worker-0 pid=14812 začíná úkol [1, 2, 1]
+2026-12-31 01:35:45 worker-0 dokončil úkol, nalezeno celkem 2
+2026-12-31 01:35:45 worker-2 pid=19568 začíná úkol [2, 1, 2]
+2026-12-31 01:35:45 worker-0 pid=14812 začíná úkol [2, 1, 1]
+2026-12-31 01:35:45 worker-0 dokončil úkol, nalezeno celkem 3
+2026-12-31 01:35:45 worker-2 dokončil úkol, nalezeno celkem 1
+2026-12-31 01:35:45 KONEC prohledáno vše nocturnalCounter=4

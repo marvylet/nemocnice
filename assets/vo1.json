@@ -1,0 +1,11 @@
+{
+  "dny": 2,
+  "lekari": {
+    "Adam": {},
+    "Barbora": {}
+  },
+  "obsazeni": [
+    {"kdy": "*", "pocet": 1}
+  ],
+  "rezim": "vse"
+}

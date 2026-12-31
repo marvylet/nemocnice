@@ -1,0 +1,24 @@
+{
+  "dny": 28,
+  "lekari": {
+    "Adam": {"nemuze": ["8-14"]},
+    "Barbora": {"nemuze": ["1,8,15"]},
+    "Cyril": {"nemuze": ["1-14:N"]},
+    "David": {"limity": [{"max": 8, "za": "obdobi"}]},
+    "Eva": {},
+    "Filip": {},
+    "Gabriela": {"max_dni_za_sebou": 3},
+    "Hana": {"limity": [{"min": 1, "za": "tyden", "smeny": "D"}]},
+    "Ivan": {"preferuje": "N"},
+    "Jana": {"preferuje": "D"}
+  },
+  "obsazeni": [
+    {"kdy": "*", "pocet": 2},
+    {"kdy": "vsedni:D", "pocet": 3}
+  ],
+  "zakazane_dvojice": [
+    {"kdy": "vsedni", "kdo": ["Eva", "Filip"]}
+  ],
+  "rezim": "limit",
+  "limit": 1
+}

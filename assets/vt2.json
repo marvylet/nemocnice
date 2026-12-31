@@ -1,0 +1,16 @@
+{
+  "dny": 7,
+  "lekari": {
+    "Adam": {"nemuze": ["po,st"]},
+    "Barbora": {"nemuze": ["vikend"]},
+    "Cyril": {"nemuze": ["*:D"]},
+    "David": {"limity": [{"min": 2, "za": "tyden"}]},
+    "Eva": {"limity": [{"max": 3, "za": "tyden"}]}
+  },
+  "obsazeni": [
+    {"kdy": "*", "pocet": 1}
+  ],
+  "po_nocni_ne_denni": true,
+  "rezim": "vse",
+  "max_ulozit": 1000
+}

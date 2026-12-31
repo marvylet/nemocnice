@@ -1,0 +1,16 @@
+{
+  "dny": 7,
+  "lekari": {
+    "Adam": {"nemuze": ["pá"]},
+    "Barbora": {"nemuze": ["pá"]},
+    "Cyril": {"nemuze": ["pá"]},
+    "David": {"nemuze": ["pá"]},
+    "Eva": {},
+    "Filip": {}
+  },
+  "obsazeni": [
+    {"kdy": "*", "pocet": 2}
+  ],
+  "rezim": "limit",
+  "limit": 1
+}

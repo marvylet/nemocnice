@@ -1,0 +1,27 @@
+{
+  "dny": 7,
+  "lekari": {
+    "Adam": {"kvalifikace": ["chirurgie"]},
+    "Barbora": {"kvalifikace": ["chirurgie"]},
+    "Cyril": {"kvalifikace": ["chirurgie"]},
+    "David": {},
+    "Eva": {"nemuze": ["út,čt"]},
+    "Filip": {"nemuze": ["vikend"]},
+    "Gabriela": {"kvalifikace": ["chirurgie", "intenzivni medicina"], "max_noci_za_sebou": 1},
+    "Hana": {"kvalifikace": ["anesteziologie"], "nemuze": ["*:N"]}
+  },
+  "obsazeni": [
+    {"kdy": "*", "pocet": 2}
+  ],
+  "vyzaduje": [
+    {"kvalifikace": "chirurgie", "min": 1}
+  ],
+  "zakazane_dvojice": [
+    {"kdo": ["Barbora", "Cyril"]}
+  ],
+  "jen_s": [
+    {"kdo": "David", "s": ["Adam", "Gabriela"]}
+  ],
+  "rezim": "limit",
+  "limit": 10
+}
